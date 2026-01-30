@@ -128,7 +128,7 @@
     "difflib": "^0.2.4",
     "enhanced-resolve": "^5.8.2",
     "es-check": "^7.0.0",
-    "eslint": "^8.0.1",
+    "eslint": "^9.26.0",
     "eslint-config-prettier": "^9.0.0",
     "eslint-import-resolver-webpack": "^0.13.4",
     "eslint-plugin-formatjs": "^4.0.2",
